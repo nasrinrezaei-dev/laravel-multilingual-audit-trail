@@ -1,0 +1,46 @@
+{
+    "name": "nasrinrezaei-dev/laravel-multilingual-audit-trail",
+    "description": "Model-agnostic, multilingual-aware audit logging for Laravel — tracks creates, updates, deletes and custom actions with full actor context and translatable field resolution.",
+    "keywords": ["laravel", "audit", "audit-log", "audit-trail", "multilingual", "translatable", "activity-log"],
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "nasrinrezaei45",
+            "email": "nasrinrezaei45@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^10.0|^11.0",
+        "illuminate/database": "^10.0|^11.0",
+        "illuminate/http": "^10.0|^11.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0",
+        "phpunit/phpunit": "^11.0",
+        "mockery/mockery": "^1.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "NasrinrezaeiDev\\LaravelMultilingualAuditTrail\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "NasrinrezaeiDev\\LaravelMultilingualAuditTrail\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "NasrinrezaeiDev\\LaravelMultilingualAuditTrail\\AuditTrailServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "scripts": {
+        "test": "phpunit"
+    }
+}
